@@ -31,26 +31,26 @@
 
 	/* MySQL Settings */
 		// MySQL Hostname, usually 'localhost' if your database is on the same server
-		$mysql['host'] 		= "127.0.0.1";
+		$mysql['host'] 		= getenv('sf_db_host');
 
 		// MySQL Port, the default port for MySQL is 3306
-		$mysql['port'] 		= '3306';
+		$mysql['port'] 		= getenv('sf_db_port');
 
 		// MySQL User, replace 'MYSQL_USER' with your actual MySQL username
-		$mysql['user'] 		= "root";
+		$mysql['user'] 		= getenv('sf_db_user');
 
 		// MySQL Password, replace 'MYSQL_PASSWORD' with your actual MySQL password
 		$mysql['pass'] 		= getenv('sf_db_pass');
 
 		// MySQL Database, replace 'MYSQL_DATABASE' with the name of your database
-		$mysql['db'] 		= "suitefish";
+		$mysql['db'] 		= getenv('sf_db_db');
 
 		// Prefix for MySQL tables, this is useful if you're sharing the database with other applications
-		$mysql['prefix'] 	= 'sf_';
+		$mysql['prefix'] 	= getenv('sf_db_prefix');
 
 	/* Site Settings */
 		// Cookie Prefix, used to uniquely identify the cookies for this application
-		$object['cookie'] 	= 'sf_';
+		$object['cookie'] 	= getenv('sf_cookie_prefix');
 
 		// Full Path to the application's root directory on the server
 		$object['path'] 	= '/var/www/html/';
