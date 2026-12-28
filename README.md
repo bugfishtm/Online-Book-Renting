@@ -4,8 +4,8 @@
 
 ## 🔍 Overview
 
-> [!TIP]
-> No new features are currently planned for this project. However, users are welcome to create issues or feature requests, which will be reviewed and responded to within 1–3 weeks.
+> [!WARNING]
+> The repository is archived and no new features are planned at this current state.
 
 The Online-Book-Renting (obr) system allows you to manage books, display them on a public page, and enable users to rent or donate books.
 
